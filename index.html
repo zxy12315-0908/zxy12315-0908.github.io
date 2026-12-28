@@ -51,9 +51,11 @@ html[lang=en] #network .fund-line{display:contents}
 html[lang="zh-CN"] #network .fund-line:last-child{justify-content:center;column-gap:9cqw}
 @media(max-width:760px){#network .fund-line{column-gap:3cqw}#network .funds a{min-height:38px}}
 @container(max-width:345px){#network .fund-line{display:contents}}
+#wechat{white-space:nowrap;color:var(--b)}#wxnotice:not(:empty){margin-top:12px;color:#334563;font-size:14px;user-select:text}#wxnotice strong{user-select:all}
+@media(max-width:560px){.actions{column-gap:16px}.actions .primary{padding:10px 15px}}
 </style>
 <nav><a href="#" class="brand"><i class="logo"></i>鹿林 · Lu Lin</a><div class="links"><a href="#talk">交流</a><a href="#topics">关注方向</a><button class="lang">EN</button></div></nav>
-<header><div><small>BEIJING · ALIBABA CLOUD</small><h1>周歆洋</h1><em>Xinyang Zhou</em><div style="font:italic 21px/1.45 Georgia;color:#334563;margin-top:16px;max-width:455px">A long-term thought partner for frontier AI researchers and investors.</div><p id="intro"></p><div class="actions"><a class="primary" href="mailto:zhouxinyang0908@gmail.com"></a><button id="copy"></button><a class="xiaohongshu" target="_blank" rel="noopener noreferrer" href="https://xhslink.com/m/4clIVQMO2xD" title="鹿林 · 636866724"><span lang="zh">小红书 ↗</span><span lang="en">Xiaohongshu ↗</span></a></div><a class="footprints" href="#network"><span lang="zh">查看交流足迹 ↓</span><span lang="en">Explore conversations ↓</span></a></div><figure><canvas width="1200" height="1052" aria-label="Trefoil knot"></canvas><figcaption>FIG. 01　/　TREFOIL KNOT</figcaption></figure></header>
+<header><div><small>BEIJING · ALIBABA CLOUD</small><h1>周歆洋</h1><em>Xinyang Zhou</em><div style="font:italic 21px/1.45 Georgia;color:#334563;margin-top:16px;max-width:455px">A long-term thought partner for frontier AI researchers and investors.</div><p id="intro"></p><div class="actions"><a class="primary" href="mailto:zhouxinyang0908@gmail.com"></a><button id="copy"></button><a class="xiaohongshu" target="_blank" rel="noopener noreferrer" href="https://xhslink.com/m/4clIVQMO2xD" title="鹿林 · 636866724"><span lang="zh">小红书 ↗</span><span lang="en">Xiaohongshu ↗</span></a><button type="button" id="wechat" title="WeChat · zxyssg12315"><span lang="zh">复制微信号</span><span lang="en">Copy WeChat ID</span></button></div><div id="wxnotice" role="status" aria-live="polite"></div><a class="footprints" href="#network"><span lang="zh">查看交流足迹 ↓</span><span lang="en">Explore conversations ↓</span></a></div><figure><canvas width="1200" height="1052" aria-label="Trefoil knot"></canvas><figcaption>FIG. 01　/　TREFOIL KNOT</figcaption></figure></header>
 <section id="compute"><div class="network"><h2 lang="zh">一线算力市场观察</h2><h2 lang="en">A field view of China’s GPU market</h2>
 <p lang="zh">我在阿里云服务过多家从事递归自我改进（RSI）和具身智能研究的头部团队，为模型训练提供算力服务，持续跟踪国内不同型号 GPU 的供需变化、租赁价格走势和集群交付周期。</p>
 
@@ -120,6 +122,14 @@ $('#topics h2').textContent=t('最近在关注','Questions I follow');
 $('#rows').innerHTML=[[t('递归式自我改进 · RSI','Recursive self-improvement'),t('新团队的形成与早期融资动向','New teams and early funding')],[t('世界模型与具身智能','Embodied AI & world models'),t('团队扩张、算力投入和产业合作','Team growth, compute spending and industry partnerships')],[t('量子算法及应用','Quantum algorithms'),t('高校科研成果走向产业的机会','Opportunities for university research in industry')]].map(([h,p])=>'<div class="row"><h3>'+h+'</h3><p>'+p+'</p></div>').join('')}
 $('.lang').onclick=()=>{en=!en;render()};render();
 $('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(mail);$('#copy').textContent=en?'Copied ✓':'已复制 ✓';setTimeout(()=>$('#copy').textContent=en?'Copy email':'复制邮箱',1900)}catch{prompt('Email',mail)}};
+const wxID='zxyssg12315',wxNotice=$('#wxnotice');
+$('#wechat').onclick=async()=>{
+ let copied=false;
+ try{await navigator.clipboard.writeText(wxID);copied=true}catch{}
+ const id=document.createElement('strong');id.textContent=wxID;
+ wxNotice.replaceChildren(en?(copied?'Copied WeChat ID: ':'Copy this WeChat ID: '):(copied?'已复制微信号：':'请手动复制微信号：'),id,en?' · Search in WeChat to add me.':'，在微信中搜索添加。');
+};
+$('.lang').addEventListener('click',()=>wxNotice.replaceChildren());
 const c=$('canvas').getContext('2d'),{sin,cos,PI}=Math;
 function point(t){return [sin(t)+2*sin(2*t),cos(t)-2*cos(2*t),-sin(3*t)]}
 let dots=[];for(let i=0;i<520;i++){let t=2*PI*i/520,[x,y,z]=point(t),[a,b,d]=point(t+.001).map((u,k)=>u-[x,y,z][k]),l=Math.hypot(a,b),m=Math.hypot(l,d);for(let j=0;j<55;j++){let u=j*2*PI/55+t*2,r=.68*cos(u),s=.68*sin(u),X=x-b*r/l-a*d*s/l/m,Y=y+a*r/l-b*d*s/l/m,Z=z+s*l/m;dots.push([600+140*(X*.94-Y*.34),525+140*(X*.34+Y*.94+.32),Z])}}
