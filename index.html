@@ -1,107 +1,42 @@
-<!doctype html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>周歆洋 Xinyang Zhou · 鹿林 Lu Lin</title>
-<meta name="description" content="周歆洋（鹿林）｜阿里云前沿 AI 业务拓展，北京。关注世界模型与具身智能、递归式自我改进和量子算法及应用。">
-<link rel="canonical" href="https://limbzxy.com/">
-<style>
-*{box-sizing:border-box}
-:root{--blue:#143cf0;--ink:#080f20}
-body{margin:0;color:var(--ink);background:white;font:500 clamp(1rem,2.35vw,1.23rem)/1.68 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
-main{width:min(89%,800px);margin:auto;padding:clamp(24px,4vw,52px) 0 36px;position:relative}
-button,a{color:var(--blue);font:inherit;cursor:pointer;text-decoration:none}
-button{background:white;border:1px solid #c4cff9;border-radius:2em;font-size:.88rem;padding:.22em .8em;font-weight:650}
-button:hover,.coffee:hover{background:#e8f0ff}
-a:hover{text-decoration:underline}
-:focus-visible{outline:3px solid #5d88ff;outline-offset:5px}
-header{position:relative;border-bottom:2px solid var(--blue);padding-bottom:.85em}
-.top{display:grid;grid-template-columns:60% 40%;align-items:center}
-.lang{position:absolute;right:0;top:0;z-index:1}
-h1{font-size:clamp(3rem,13.6vw,7.4rem);line-height:1.1;letter-spacing:-.046em;margin:0 0 0 -.02em;font-weight:950}
-.name{font:bold clamp(1.4rem,7.1vw,3.85rem)/1.17 Georgia,"Times New Roman",serif;letter-spacing:-.038em;margin:.1em 0 .18em}
-.alias{font:bold clamp(1.15rem,4.4vw,2rem)/1.25 Georgia,"Times New Roman",serif;color:var(--blue)}
-canvas{min-width:0;width:100%;display:block;margin:16px 0 0;aspect-ratio:1200/1052}
-.role{margin:.85em 0 0;font-size:clamp(.92rem,4.4vw,1.85rem);line-height:1.35;font-weight:800}
-section{margin-top:1.45em}
-h2{display:flex;align-items:center;gap:.65em;font-size:clamp(1.45rem,5.1vw,2rem);font-weight:850;line-height:1.25;margin:0 0 .34em;color:var(--blue)}
-h2 small{font:750 .68em/1.2 system-ui;letter-spacing:.02em}
-p{margin:0;text-wrap:pretty}
-p+p{margin-top:.55em}
-.topics,footer{display:flex;align-items:center;justify-content:space-between;gap:.6em}
-ul{list-style:none;padding:0;margin:0;font-size:clamp(1rem,3.75vw,1.43rem);font-weight:700}
-.coffee{position:relative;white-space:nowrap;display:inline-block;padding:.56em 1.1em;border:2px solid var(--blue);border-radius:2em;background:#effaff;font-size:clamp(.92rem,3.5vw,1.28rem);font-weight:750;line-height:1.35;margin-right:2%}
-.coffee:after{content:"";position:absolute;bottom:-.46em;left:.72em;height:.7em;width:.8em;border:solid var(--blue);border-width:0 0 2px 2px;border-radius:0 0 100% 0;transform:skew(-30deg);background:inherit}
-footer{border-top:2px solid var(--blue);margin-top:1.7em;padding-top:1em;flex-wrap:wrap}
-footer a{font-size:clamp(.92rem,4.25vw,1.65rem);font-weight:750;letter-spacing:-.025em}
-html:lang(en) [data-zh],html:lang(zh) [data-en]{display:none}
-html:lang(en) h1{font:700 clamp(2.2rem,9vw,5.2rem)/1 Georgia,serif;letter-spacing:-.05em}
-html:lang(en) .name{font-size:clamp(1.4rem,5vw,2.4rem);margin:.35em 0}
-html:lang(en) .role{font-size:clamp(1rem,3.1vw,1.45rem)}
-@media(max-width:620px){
-.top{padding-top:12px}canvas{margin-top:23px}
-.lang{top:-10px;font-size:.78rem}
-.coffee{padding:.56em .7em;margin-right:0}
-html:lang(en) .topics{align-items:flex-start;flex-direction:column}
-footer button{font-size:.78rem}
-}
-@media(max-width:365px){.topics{flex-direction:column;align-items:flex-start}}
-</style></head>
-<body><main>
-<header>
-<button class="lang" type="button" aria-label="Switch to English">EN</button>
-<div class="top">
-<div>
-<h1 data-zh>周歆洋</h1><h1 data-en>Xinyang Zhou</h1>
-<div class="name" data-zh>Xinyang Zhou</div><div class="name" data-en>周歆洋</div>
-<div class="alias">鹿林 / Lu Lin</div>
-</div>
-<canvas width="1200" height="1052" aria-hidden="true"></canvas>
-</div>
-<p class="role" data-zh>阿里云 · 前沿 AI 业务拓展　/　北京</p>
-<p class="role" data-en>Alibaba Cloud · Frontier AI Business Development / Beijing</p>
-</header>
-<section>
-<h2><span data-zh>关于我</span><small data-zh>ABOUT</small><span data-en>About</span></h2>
-<p data-zh>我在阿里云负责前沿 AI 业务拓展，为前沿研究团队及 AI 初创企业提供高性能算力、模型与数据服务，期待陪伴优秀的团队从早期探索走向规模化发展，与他们共同成长。此前任职于华为云，拥有数据科学与大数据技术专业背景。</p>
-<p data-en>I work in frontier AI business development at Alibaba Cloud, providing compute, model and data services to research teams and AI startups. I love working with teams from their first experiments through to scaling up, and growing alongside them. I previously worked at Huawei Cloud and studied Data Science and Big Data Technology.</p>
-</section>
-<section id="topics">
-<h2><span data-zh>关注方向</span><small data-zh>INTERESTS</small><span data-en>Interests</span></h2>
-<div class="topics">
-<ul data-zh><li>世界模型与具身智能</li><li>递归式自我改进（RSI）</li><li>量子算法及应用</li></ul>
-<ul data-en><li>World models and embodied AI</li><li>Recursive self-improvement (RSI)</li><li>Quantum algorithms and applications</li></ul>
-<a class="coffee" href="mailto:zhouxinyang0908@gmail.com?subject=Coffee%20in%20Beijing"><span data-zh>随时约咖啡</span><span data-en>Let’s grab coffee</span> ☕️</a>
-</div>
-</section>
-<section id="talk">
-<h2><span data-zh>欢迎交流</span><small data-zh>LET’S CONNECT</small><span data-en>Let’s connect</span></h2>
-<div data-zh><p>我和 Qwen、Seed、Kimi、智谱的研究员交流过，也接触过红杉、高瓴、五源等投资机构。</p>
-<p>我关注新团队如何从研究走向创业，也乐于分享一线 GPU 供需、训练成本和集群交付方面的观察。</p></div>
-<div data-en><p>I’ve spoken with researchers at Qwen, Seed, Kimi and Zhipu, as well as investors at HongShan, Hillhouse and 5Y Capital.</p>
-<p>I’m interested in how research teams get startups off the ground. I’m also happy to share what I’m seeing firsthand in GPU supply and demand, training costs and cluster delivery.</p></div>
-</section>
-<footer><a href="mailto:zhouxinyang0908@gmail.com">zhouxinyang0908@gmail.com</a><button id="copy" aria-live="polite">复制邮箱</button></footer>
-</main>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>周歆洋 Xinyang Zhou · 鹿林 Lu Lin</title>
+<style>html[lang=en] h1{font-size:clamp(38px,5.6vw,68px)}
+*{box-sizing:border-box}body{margin:auto;width:min(1120px,88%);background:#fafaf7;color:#171c26;font:16px/1.8 Arial,"PingFang SC",sans-serif;--b:#204be2}a,button{font:inherit;color:inherit;text-decoration:none;cursor:pointer}button{background:none;border:none;padding:0}nav,footer,.links,.brand,.actions{display:flex;align-items:center;gap:26px}nav,footer{justify-content:space-between;border-bottom:1px solid #d7d9df;height:86px;font-size:14px}.brand{font-weight:bold;gap:12px;font-size:17px}.logo{width:29px;height:29px;background:repeating-linear-gradient(120deg,var(--b) 0 4px,transparent 4px 6px);border-radius:50%}nav a:hover,button:hover,article a,small,.lang{color:var(--b)}header{display:grid;grid-template-columns:52% 48%;align-items:center;padding:65px 0 70px}small,figcaption,.index{font:12px/1.6 monospace;letter-spacing:1.3px}h1{font-size:clamp(54px,6vw,86px);line-height:1.1;margin:22px 0 8px;letter-spacing:-.045em}em{font:italic 36px Georgia;color:var(--b)}p{color:#485260;margin:16px 0}header p{font-size:18px;max-width:490px;margin:25px 0 30px}.primary{background:var(--b);color:white;padding:11px 23px;border-radius:6px}.primary:hover{background:#1336aa}.actions{font-size:15px}.actions button{border-bottom:1px solid}figure{margin:0;position:relative}canvas{display:block;width:100%;aspect-ratio:1.14}figcaption{text-align:center;color:#667184;font-size:10px}section{border-top:1px solid #c7cbd4;padding:38px 0 54px}h2{font-size:29px;letter-spacing:-.03em;margin:0 0 24px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:8%}article+article{position:relative}article+article:before{content:'';position:absolute;left:-9%;height:100%;border-left:1px solid #ddd}h3{font-size:22px;line-height:1.45;margin:12px 0}article a{font-weight:bold}.row{display:grid;grid-template-columns:32% 1fr;gap:3%;align-items:baseline;border-top:1px solid #ddd;padding:20px 0}.row p,.row h3{margin:0}.row h3{font-size:18px}footer{border-top:1px solid #ccc;border-bottom:0}html{scroll-behavior:smooth}html[lang="zh-CN"] [lang=en],html[lang=en] [lang=zh]{display:none}
+@media(max-width:730px){nav{height:65px}.links{gap:14px}.links a:first-child{display:none}.brand{font-size:14px;gap:6px}.logo{width:21px;height:21px}header,.grid,.row{display:block}header{padding:37px 0 26px}header p{font-size:16px;margin:17px 0 23px}em{font-size:29px}figure{width:min(90%,350px);margin:15px auto 0}article+article{margin-top:32px}article+article:before{display:none}.row p{margin-top:8px}section{padding:28px 0}footer{font-size:12px;gap:6px;flex-wrap:wrap}.actions{gap:18px}}
+
+header{padding:34px 0 42px}.stats{display:flex;gap:25px;margin:22px 0 28px}.stats div{font-size:14px;line-height:1.45;flex:1}.stats b{display:block;color:var(--b);font:normal 36px Georgia}.stats div+div{border-left:1px solid #d8dce4;padding-left:18px}.network{max-width:780px}.network p{margin:9px 0}.network strong{color:#171c26}@media(max-width:730px){.stats{gap:9px}.stats div{font-size:12px}.stats div+div{padding-left:9px}.stats b{font-size:30px}header{padding-bottom:18px}}
+</style>
+<nav><a href="#" class="brand"><i class="logo"></i>鹿林 · Lu Lin</a><div class="links"><a href="#talk">交流</a><a href="#topics">关注方向</a><button class="lang">EN</button></div></nav>
+<header><div><small>BEIJING · ALIBABA CLOUD</small><h1>周歆洋</h1><em>Xinyang Zhou</em><div style="font:italic 21px/1.45 Georgia;color:#334563;margin-top:16px;max-width:455px">A long-term thought partner for frontier AI researchers and investors.</div><p id="intro"></p><div class="stats"><div><b>18</b><span id="vc">家投资及财务顾问机构</span></div><div><b>4</b><span id="lab">个代表性基模团队</span></div></div><div class="actions"><a class="primary" href="mailto:zhouxinyang0908@gmail.com"></a><button id="copy"></button></div></div><figure><canvas width="1200" height="1052" aria-label="Trefoil knot"></canvas><figcaption>FIG. 01　/　TREFOIL KNOT</figcaption></figure></header>
+<section id="compute"><div class="network"><h2 lang="zh">一线算力市场观察</h2><h2 lang="en">A field view of China’s GPU market</h2>
+<p lang="zh">我在阿里云服务过多家从事递归自我改进（RSI）和具身智能研究的头部团队，为模型训练提供算力服务，持续跟踪国内不同型号 GPU 的供需变化、租赁价格走势和集群交付周期。</p>
+
+<p lang="en">At Alibaba Cloud, I’ve helped leading teams in recursive self-improvement (RSI) and embodied AI access compute for model training. I track GPU availability, rental rates and cluster lead times across China.</p>
+</div></section><section id="network"><h2></h2><div class="network"></div></section><section id="talk"><h2></h2><div class="grid"></div></section><section><h2 lang="zh">算力与数据合作</h2><h2 lang="en">Compute and data partnerships</h2><p lang="zh">我们为 AI 研究团队和创业公司提供模型训练与推理所需的算力。欢迎拥有高质量数据集的团队与我联系，探讨数据授权与应用。也期待与高校及科研机构的实验室合作，共建数据集、开展联合研究。</p><p lang="en">We provide compute for AI research teams and startups to train and run models. If your team has a high-quality dataset, I’d love to discuss licensing and potential uses. I also welcome collaborations with university and research labs to build datasets and pursue joint research.</p></section><section id="topics"><h2></h2><div id="rows"></div></section>
+<footer><a href="mailto:zhouxinyang0908@gmail.com">Email ↗</a><span id="note"></span></footer>
 <script>
-const $=q=>document.querySelector(q), lang=$('.lang'),copy=$('#copy');
+const $=q=>document.querySelector(q),mail='zhouxinyang0908@gmail.com';
 let en=false;
-function label(){copy.textContent=en?'Copy email':'复制邮箱'}
-lang.onclick=()=>{
- en=!en;
- document.documentElement.lang=en?'en':'zh-CN';
- lang.textContent=en?'中文':'EN';
- lang.setAttribute('aria-label',en?'切换到中文':'Switch to English');
- label();
-};
-copy.onclick=async()=>{
- const email=$('footer a').textContent;
- try{await navigator.clipboard.writeText(email);copy.textContent=en?'Copied ✓':'已复制 ✓';setTimeout(label,1800)}
- catch{prompt(en?'Copy email':'复制邮箱',email)}
-};
+function render(){
+let t=(a,b)=>en?b:a;document.documentElement.lang=t('zh-CN','en');$('.lang').textContent=t('EN','中文');$('.links a').textContent=t('交流','Connect');$('.links a+a').textContent=t('关注方向','Interests');
+$('h1').textContent=t('周歆洋','Xinyang Zhou');$('em').textContent=t('Xinyang Zhou','周歆洋');
+$('#intro').textContent=t('我在阿里云负责前沿 AI 业务拓展，为前沿研究团队及 AI 初创企业提供高性能算力、模型与数据服务，期待陪伴优秀的团队从早期探索走向规模化发展，与他们共同成长。此前任职于华为云，拥有数据科学与大数据技术专业背景。','I work in frontier AI business development at Alibaba Cloud, providing compute, model and data services to research teams and AI startups. I enjoy growing alongside teams from their first experiments through to scaling up. I previously worked at Huawei Cloud and studied Data Science and Big Data Technology.');
+$('#vc').textContent=t('家投资及财务顾问机构','Investment & advisory firms');$('#lab').textContent=t('个代表性基模团队','Foundation model teams');
+$('#network h2').textContent=t('日常交流圈','Who I connect with');
+$('#network .network').innerHTML=[
+[t('前沿投资','Investing'),t('我接触过红杉资本、高瓴资本、五源资本等 18 家投资及财务顾问机构，关注早期资金的流向和投资人的长期判断。','I’ve connected with 18 investment and advisory firms, including HongShan, Hillhouse and 5Y Capital. I follow early-stage funding and long-term investor perspectives.')],
+[t('基模研究','Research'),t('我与 Qwen、Seed、智谱、Kimi 等团队的研究员及技术负责人有过直接交流，关注他们对研究方向和个人发展的看法。','I’ve spoken with researchers and technical leads at Qwen, Seed, Zhipu and Kimi about research priorities and career paths.')],
+[t('高校与实验室','Academia'),t('我已与清华大学、上海交通大学和北京大学的学者建立联系，关注实验室里的新方法如何在真实场景中得到验证。','I’ve connected with researchers at Tsinghua University, Shanghai Jiao Tong University and Peking University. I follow how new methods are tested outside the lab.')]].map(([a,b])=>'<p><strong>'+a+'</strong>　'+b+'</p>').join('');
+$('.primary').textContent=t('发邮件聊聊 ↗','Get in touch ↗');$('#copy').textContent=t('复制邮箱','Copy email');$('#note').textContent=t('个人主页 · 仅代表个人观点','Personal views only');
+$('#talk h2').textContent=t('欢迎交流','Let’s connect');
+$('.grid').innerHTML='<div style="grid-column:1/-1"><p>'+t('我关注新团队如何从研究走向创业，也乐于分享一线 GPU 供需、训练成本和集群交付方面的观察。','I’m interested in how research teams get startups off the ground. I’m happy to share what I’m seeing firsthand in GPU supply and demand, training costs and cluster delivery.')+'</p><a style="color:var(--b)" href="mailto:'+mail+'?subject=Coffee%20in%20Beijing">'+t('随时约咖啡 ☕️','Let’s grab coffee ☕️')+'</a></div>';
+
+
+$('#topics h2').textContent=t('最近在关注','Questions I follow');
+$('#rows').innerHTML=[[t('递归式自我改进 · RSI','Recursive self-improvement'),t('新团队的形成与早期融资动向','New teams and early funding')],[t('世界模型与具身智能','Embodied AI & world models'),t('团队扩张、算力投入和产业合作','Team growth, compute spending and industry partnerships')],[t('量子算法及应用','Quantum algorithms'),t('高校科研成果走向产业的机会','Opportunities for university research in industry')]].map(([h,p])=>'<div class="row"><h3>'+h+'</h3><p>'+p+'</p></div>').join('')}
+$('.lang').onclick=()=>{en=!en;render()};render();
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(mail);$('#copy').textContent=en?'Copied ✓':'已复制 ✓';setTimeout(()=>$('#copy').textContent=en?'Copy email':'复制邮箱',1900)}catch{prompt('Email',mail)}};
 const c=$('canvas').getContext('2d'),{sin,cos,PI}=Math;
 function point(t){return [sin(t)+2*sin(2*t),cos(t)-2*cos(2*t),-sin(3*t)]}
-let dots=[];for(let i=0;i<370;i++){let t=2*PI*i/370,[x,y,z]=point(t),[a,b,d]=point(t+.001).map((u,k)=>u-[x,y,z][k]),l=Math.hypot(a,b),m=Math.hypot(l,d);for(let j=0;j<41;j++){let u=j*2*PI/41+t*2,r=.68*cos(u),s=.68*sin(u),X=x-b*r/l-a*d*s/l/m,Y=y+a*r/l-b*d*s/l/m,Z=z+s*l/m;dots.push([643+132*(X*.94-Y*.34),508+132*(X*.34+Y*.94+.32),Z])}}
-for(let [x,y,z] of dots.sort((a,b)=>a[2]-b[2])){c.fillStyle='rgba(20,60,240,'+(.51+.21*z)+')';c.beginPath();c.arc(x,y,2.45+.46*z,0,7);c.fill()}
+let dots=[];for(let i=0;i<520;i++){let t=2*PI*i/520,[x,y,z]=point(t),[a,b,d]=point(t+.001).map((u,k)=>u-[x,y,z][k]),l=Math.hypot(a,b),m=Math.hypot(l,d);for(let j=0;j<55;j++){let u=j*2*PI/55+t*2,r=.68*cos(u),s=.68*sin(u),X=x-b*r/l-a*d*s/l/m,Y=y+a*r/l-b*d*s/l/m,Z=z+s*l/m;dots.push([600+140*(X*.94-Y*.34),525+140*(X*.34+Y*.94+.32),Z])}}
+for(let [x,y,z] of dots.sort((a,b)=>a[2]-b[2])){c.fillStyle='rgba(23,65,220,'+(.51+.21*z)+')';c.beginPath();c.arc(x,y,2.1+.46*z,0,7);c.fill()}
 </script></html>
