@@ -3,7 +3,7 @@
 *{box-sizing:border-box}body{margin:auto;width:min(1120px,88%);background:#fafaf7;color:#171c26;font:16px/1.8 Arial,"PingFang SC",sans-serif;--b:#204be2}a,button{font:inherit;color:inherit;text-decoration:none;cursor:pointer}button{background:none;border:none;padding:0}nav,footer,.links,.brand,.actions{display:flex;align-items:center;gap:26px}nav,footer{justify-content:space-between;border-bottom:1px solid #d7d9df;height:86px;font-size:14px}.brand{font-weight:bold;gap:12px;font-size:17px}.logo{width:29px;height:29px;background:repeating-linear-gradient(120deg,var(--b) 0 4px,transparent 4px 6px);border-radius:50%}nav a:hover,button:hover,article a,small,.lang{color:var(--b)}header{display:grid;grid-template-columns:52% 48%;align-items:center;padding:65px 0 70px}small,figcaption,.index{font:12px/1.6 monospace;letter-spacing:1.3px}h1{font-size:clamp(54px,6vw,86px);line-height:1.1;margin:22px 0 8px;letter-spacing:-.045em}em{font:italic 36px Georgia;color:var(--b)}p{color:#485260;margin:16px 0}header p{font-size:18px;max-width:490px;margin:25px 0 30px}.primary{background:var(--b);color:white;padding:11px 23px;border-radius:6px}.primary:hover{background:#1336aa}.actions{font-size:15px}.actions button{border-bottom:1px solid}figure{margin:0;position:relative}canvas{display:block;width:100%;aspect-ratio:1.14}figcaption{text-align:center;color:#667184;font-size:10px}section{border-top:1px solid #c7cbd4;padding:38px 0 54px}h2{font-size:29px;letter-spacing:-.03em;margin:0 0 24px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:8%}article+article{position:relative}article+article:before{content:'';position:absolute;left:-9%;height:100%;border-left:1px solid #ddd}h3{font-size:22px;line-height:1.45;margin:12px 0}article a{font-weight:bold}.row{display:grid;grid-template-columns:32% 1fr;gap:3%;align-items:baseline;border-top:1px solid #ddd;padding:20px 0}.row p,.row h3{margin:0}.row h3{font-size:18px}footer{border-top:1px solid #ccc;border-bottom:0}html{scroll-behavior:smooth}html[lang="zh-CN"] [lang=en],html[lang=en] [lang=zh]{display:none}
 @media(max-width:730px){nav{height:65px}.links{gap:14px}.links a:first-child{display:none}.brand{font-size:14px;gap:6px}.logo{width:21px;height:21px}header,.grid,.row{display:block}header{padding:37px 0 26px}header p{font-size:16px;margin:17px 0 23px}em{font-size:29px}figure{width:min(90%,350px);margin:15px auto 0}article+article{margin-top:32px}article+article:before{display:none}.row p{margin-top:8px}section{padding:28px 0}footer{font-size:12px;gap:6px;flex-wrap:wrap}.actions{gap:18px}}
 
-header{padding:34px 0 42px}.stats{display:flex;gap:25px;margin:22px 0 28px}.stats div{font-size:14px;line-height:1.45;flex:1}.stats b{display:block;color:var(--b);font:normal 36px Georgia}.stats div+div{border-left:1px solid #d8dce4;padding-left:18px}.network{max-width:780px}.network p{margin:9px 0}.network strong{color:#171c26}@media(max-width:730px){.stats{gap:9px}.stats div{font-size:12px}.stats div+div{padding-left:9px}.stats b{font-size:30px}header{padding-bottom:18px}}
+header{padding:34px 0 42px}.network{max-width:780px}.network p{margin:9px 0}.network strong{color:#171c26}@media(max-width:730px){header{padding-bottom:18px}}
 #message h2{margin-bottom:4px}#message form{max-width:720px}#message p{font-size:14px;margin:0 0 18px}#message label{display:block;font-size:15px;margin:14px 0}#message textarea,#message input{display:block;width:100%;margin-top:5px;border:1px solid #c7cbd4;border-radius:6px;background:#fff;color:inherit;font:16px/1.6 Arial,"PingFang SC",sans-serif;padding:12px 14px}#message textarea{resize:vertical;min-height:120px}#message :focus-visible{outline:2px solid var(--b);outline-offset:2px}#message button{font-size:15px}#message button:hover{color:white}#message button:disabled{opacity:.65;cursor:wait}#message .feedback{margin:12px 0 0;overflow-wrap:anywhere}#message a{color:var(--b)}#message [hidden]{display:none}
 /* Conversations */
 #network .network{max-width:none}
@@ -44,9 +44,10 @@ html[lang=en] #network .fund-line{display:contents}
 @container(max-width:320px){#network .fund-line{display:contents}}
 @media(max-width:760px){#network .groups{grid-template-columns:1fr;gap:30px}#network .group{padding:0}#network .cloud.funds{flex-flow:row wrap;justify-content:center;gap:3px 15px}#network .fund-line{width:100%}#network .cloud.labs{margin-top:8px}}
 .actions{flex-wrap:wrap;row-gap:12px}.xiaohongshu{white-space:nowrap;color:var(--b)}.xiaohongshu:hover,.xiaohongshu:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.footprints{display:inline-block;margin-top:20px;color:var(--b);font-size:15px}.footprints:hover,.footprints:focus-visible{text-decoration:underline;text-underline-offset:4px}#network h3 span{display:inline-block;font-size:14px;color:#526181;font-weight:400;letter-spacing:0}#network{scroll-margin-top:12px}
 </style>
 <nav><a href="#" class="brand"><i class="logo"></i>鹿林 · Lu Lin</a><div class="links"><a href="#talk">交流</a><a href="#topics">关注方向</a><button class="lang">EN</button></div></nav>
-<header><div><small>BEIJING · ALIBABA CLOUD</small><h1>周歆洋</h1><em>Xinyang Zhou</em><div style="font:italic 21px/1.45 Georgia;color:#334563;margin-top:16px;max-width:455px">A long-term thought partner for frontier AI researchers and investors.</div><p id="intro"></p><div class="stats"><div><b>18</b><span id="vc">家投资及财务顾问机构</span></div><div><b>4</b><span id="lab">个代表性基模团队</span></div></div><div class="actions"><a class="primary" href="mailto:zhouxinyang0908@gmail.com"></a><button id="copy"></button><a class="xiaohongshu" target="_blank" rel="noopener noreferrer" href="https://xhslink.com/m/4clIVQMO2xD" title="鹿林 · 636866724"><span lang="zh">小红书 ↗</span><span lang="en">Xiaohongshu ↗</span></a></div></div><figure><canvas width="1200" height="1052" aria-label="Trefoil knot"></canvas><figcaption>FIG. 01　/　TREFOIL KNOT</figcaption></figure></header>
+<header><div><small>BEIJING · ALIBABA CLOUD</small><h1>周歆洋</h1><em>Xinyang Zhou</em><div style="font:italic 21px/1.45 Georgia;color:#334563;margin-top:16px;max-width:455px">A long-term thought partner for frontier AI researchers and investors.</div><p id="intro"></p><div class="actions"><a class="primary" href="mailto:zhouxinyang0908@gmail.com"></a><button id="copy"></button><a class="xiaohongshu" target="_blank" rel="noopener noreferrer" href="https://xhslink.com/m/4clIVQMO2xD" title="鹿林 · 636866724"><span lang="zh">小红书 ↗</span><span lang="en">Xiaohongshu ↗</span></a></div><a class="footprints" href="#network"><span lang="zh">查看交流足迹 ↓</span><span lang="en">Explore conversations ↓</span></a></div><figure><canvas width="1200" height="1052" aria-label="Trefoil knot"></canvas><figcaption>FIG. 01　/　TREFOIL KNOT</figcaption></figure></header>
 <section id="compute"><div class="network"><h2 lang="zh">一线算力市场观察</h2><h2 lang="en">A field view of China’s GPU market</h2>
 <p lang="zh">我在阿里云服务过多家从事递归自我改进（RSI）和具身智能研究的头部团队，为模型训练提供算力服务，持续跟踪国内不同型号 GPU 的供需变化、租赁价格走势和集群交付周期。</p>
 
@@ -54,11 +55,11 @@ html[lang=en] #network .fund-line{display:contents}
 </div></section><section id="network">
 <h2 lang="zh">交流足迹<span>Conversations</span></h2><h2 lang="en">Conversations</h2>
 <div class="network">
-<p lang="zh">我常和投资人、财务顾问、研究员聊前沿研究、早期创业和算力需求。这里列出部分交流对象所在的机构和团队。</p>
-<p lang="en">A selection of firms and teams whose investors, advisors and researchers I’ve spoken with about research, starting companies and compute needs.</p>
+<p lang="zh">我常和投资人、财务顾问、研究员聊前沿研究、早期创业和算力需求。</p>
+<p lang="en">I’ve spoken with investors, advisors and researchers about frontier research, early-stage startups and compute needs.</p>
 <div class="groups">
 <div class="group">
-<h3 lang="zh">投资机构、战投与财务顾问</h3><h3 lang="en">Investors & financial advisors</h3>
+<h3 lang="zh">投资机构、战投与财务顾问 <span>（共 18 家，展示 14 家）</span></h3><h3 lang="en">Investors &amp; advisors <span>· 14 of 18 shown</span></h3>
 <div class="cloud funds"><div class="fund-line"><a class="s2" target="_blank" rel="noopener noreferrer" href="https://yunqi.vc/"><span lang="zh">云启资本</span><span lang="en">Yunqi Partners</span></a>
 <a class="s4" target="_blank" rel="noopener noreferrer" href="https://www.hillhouseinvestment.com/"><span lang="zh">高瓴</span><span lang="en">Hillhouse</span></a>
 <a class="s2" target="_blank" rel="noopener noreferrer" href="https://www.linear.vc/"><span lang="zh">线性资本</span><span lang="en">Linear Capital</span></a></div>
@@ -74,7 +75,7 @@ html[lang=en] #network .fund-line{display:contents}
 <div class="fund-line"><a class="s1" target="_blank" rel="noopener noreferrer" href="https://cygnusequity.com/"><span lang="zh">高鹄资本</span><span lang="en">Cygnus Equity</span></a>
 <a class="s1" target="_blank" rel="noopener noreferrer" href="https://glacierchina.com/"><span lang="zh">庚辛资本</span><span lang="en">Glacier Capital</span></a></div></div></div>
 <div class="group">
-<h3 lang="zh">基模团队</h3><h3 lang="en">Foundation model teams</h3>
+<h3 lang="zh">基模团队 <span>（4 个）</span></h3><h3 lang="en">Foundation model teams <span>· 4</span></h3>
 <div class="cloud labs">
 <a target="_blank" rel="noopener noreferrer" href="https://qwen.ai/">Qwen</a>
 <a target="_blank" rel="noopener noreferrer" href="https://seed.bytedance.com/">Seed</a>
@@ -101,7 +102,7 @@ function render(){
 let t=(a,b)=>en?b:a;document.documentElement.lang=t('zh-CN','en');$('.lang').textContent=t('EN','中文');$('.links a').textContent=t('交流','Connect');$('.links a+a').textContent=t('关注方向','Interests');
 $('h1').textContent=t('周歆洋','Xinyang Zhou');$('em').textContent=t('Xinyang Zhou','周歆洋');
 $('#intro').textContent=t('我在阿里云负责前沿 AI 业务拓展，为前沿研究团队及 AI 初创企业提供高性能算力、模型与数据服务，期待陪伴优秀的团队从早期探索走向规模化发展，与他们共同成长。此前任职于华为云，拥有数据科学与大数据技术专业背景。','I work in frontier AI business development at Alibaba Cloud, providing compute, model and data services to research teams and AI startups. I enjoy growing alongside teams from their first experiments through to scaling up. I previously worked at Huawei Cloud and studied Data Science and Big Data Technology.');
-$('#vc').textContent=t('家投资及财务顾问机构','Investment & advisory firms');$('#lab').textContent=t('个代表性基模团队','Foundation model teams');
+
 
 $('.primary').textContent=t('发邮件聊聊 ↗','Get in touch ↗');$('#copy').textContent=t('复制邮箱','Copy email');$('#note').textContent=t('个人主页 · 仅代表个人观点','Personal views only');
 $('#talk h2').textContent=t('欢迎交流','Let’s connect');
