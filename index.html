@@ -5,6 +5,29 @@
 
 header{padding:34px 0 42px}.stats{display:flex;gap:25px;margin:22px 0 28px}.stats div{font-size:14px;line-height:1.45;flex:1}.stats b{display:block;color:var(--b);font:normal 36px Georgia}.stats div+div{border-left:1px solid #d8dce4;padding-left:18px}.network{max-width:780px}.network p{margin:9px 0}.network strong{color:#171c26}@media(max-width:730px){.stats{gap:9px}.stats div{font-size:12px}.stats div+div{padding-left:9px}.stats b{font-size:30px}header{padding-bottom:18px}}
 #message h2{margin-bottom:4px}#message form{max-width:720px}#message p{font-size:14px;margin:0 0 18px}#message label{display:block;font-size:15px;margin:14px 0}#message textarea,#message input{display:block;width:100%;margin-top:5px;border:1px solid #c7cbd4;border-radius:6px;background:#fff;color:inherit;font:16px/1.6 Arial,"PingFang SC",sans-serif;padding:12px 14px}#message textarea{resize:vertical;min-height:120px}#message :focus-visible{outline:2px solid var(--b);outline-offset:2px}#message button{font-size:15px}#message button:hover{color:white}#message button:disabled{opacity:.65;cursor:wait}#message .feedback{margin:12px 0 0;overflow-wrap:anywhere}#message a{color:var(--b)}#message [hidden]{display:none}
+/* Conversations */
+#network .network{max-width:none}
+#network h2{margin-bottom:4px}
+#network h2 span{font:italic 21px Georgia,serif;color:var(--b);margin-left:14px}
+#network .groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:30px 0 22px}
+#network .group{padding:0 7%}
+#network .group+ .group{border-left:1px solid #d7d9df}
+#network h3{font:600 15px/1.5 Arial,"PingFang SC",sans-serif;color:#47546a;text-align:center;letter-spacing:.025em;margin:0}
+#network .cloud{position:relative;container-type:inline-size;max-width:440px;margin:0 auto;aspect-ratio:2.35}
+#network .cloud a{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-weight:650;line-height:1.3;letter-spacing:-.035em;min-height:44px;display:flex;flex-direction:column;justify-content:center;align-items:center;transition:opacity .22s,color .22s,transform .22s;color:#1c2f4f}
+#network .cloud a span{font:italic max(14px,4cqw)/1.2 Georgia,serif;letter-spacing:0}
+#network .funds a:nth-child(1){left:23%;top:36%;font-size:8.2cqw;color:#204be2}
+#network .funds a:nth-child(2){left:51%;top:72%;font-size:7.1cqw}
+#network .funds a:nth-child(3){left:79%;top:34%;font-size:7.5cqw;color:#476dc6}
+#network .labs a:nth-child(1){left:22%;top:39%;font-size:10cqw;color:#204be2}
+#network .labs a:nth-child(2){left:66%;top:28%;font-size:8.8cqw;color:#476dc6}
+#network .labs a:nth-child(3){left:43%;top:76%;font-size:9cqw}
+#network .labs a:nth-child(4){left:82%;top:68%;font-size:7.2cqw;color:#204be2}
+#network .cloud a:focus-visible{outline:2px solid var(--b);outline-offset:4px}
+@media(hover:hover){#network .cloud:has(a:hover) a:not(:hover){opacity:.48}#network .cloud a:hover{color:#002cc8;transform:translate(-50%,-50%) scale(1.06)}}
+#network .academia{padding-top:18px;border-top:1px solid #ddd;margin:0}
+@media(max-width:760px){#network .groups{grid-template-columns:1fr;gap:20px}#network .group{padding:0}#network .group+.group{border:0}#network h2 span{font-size:18px;margin-left:10px}}
+@media(prefers-reduced-motion:reduce){#network .cloud a{transition:none}}
 </style>
 <nav><a href="#" class="brand"><i class="logo"></i>鹿林 · Lu Lin</a><div class="links"><a href="#talk">交流</a><a href="#topics">关注方向</a><button class="lang">EN</button></div></nav>
 <header><div><small>BEIJING · ALIBABA CLOUD</small><h1>周歆洋</h1><em>Xinyang Zhou</em><div style="font:italic 21px/1.45 Georgia;color:#334563;margin-top:16px;max-width:455px">A long-term thought partner for frontier AI researchers and investors.</div><p id="intro"></p><div class="stats"><div><b>18</b><span id="vc">家投资及财务顾问机构</span></div><div><b>4</b><span id="lab">个代表性基模团队</span></div></div><div class="actions"><a class="primary" href="mailto:zhouxinyang0908@gmail.com"></a><button id="copy"></button></div></div><figure><canvas width="1200" height="1052" aria-label="Trefoil knot"></canvas><figcaption>FIG. 01　/　TREFOIL KNOT</figcaption></figure></header>
@@ -12,7 +35,30 @@ header{padding:34px 0 42px}.stats{display:flex;gap:25px;margin:22px 0 28px}.stat
 <p lang="zh">我在阿里云服务过多家从事递归自我改进（RSI）和具身智能研究的头部团队，为模型训练提供算力服务，持续跟踪国内不同型号 GPU 的供需变化、租赁价格走势和集群交付周期。</p>
 
 <p lang="en">At Alibaba Cloud, I’ve helped leading teams in recursive self-improvement (RSI) and embodied AI access compute for model training. I track GPU availability, rental rates and cluster lead times across China.</p>
-</div></section><section id="network"><h2></h2><div class="network"></div></section><section id="talk"><h2></h2><div class="grid"></div></section><section><h2 lang="zh">算力与数据合作</h2><h2 lang="en">Compute and data partnerships</h2><p lang="zh">我们为 AI 研究团队和创业公司提供模型训练与推理所需的算力。欢迎拥有高质量数据集的团队与我联系，探讨数据授权与应用。也期待与高校及科研机构的实验室合作，共建数据集、开展联合研究。</p><p lang="en">We provide compute for AI research teams and startups to train and run models. If your team has a high-quality dataset, I’d love to discuss licensing and potential uses. I also welcome collaborations with university and research labs to build datasets and pursue joint research.</p></section><section id="topics"><h2></h2><div id="rows"></div></section>
+</div></section><section id="network">
+<h2 lang="zh">交流足迹<span>Conversations</span></h2><h2 lang="en">Conversations</h2>
+<div class="network">
+<p lang="zh">我常和投资人、研究员聊前沿研究、早期创业和算力需求。这里列出部分交流对象所在的机构和团队。</p>
+<p lang="en">A selection of firms and teams whose investors and researchers I’ve spoken with about research, starting companies and compute needs.</p>
+<div class="groups">
+<div class="group">
+<h3 lang="zh">投资机构</h3><h3 lang="en">Investment firms</h3>
+<div class="cloud funds">
+<a target="_blank" rel="noopener noreferrer" href="https://www.hongshan.com/">红杉<span>HongShan</span></a>
+<a target="_blank" rel="noopener noreferrer" href="https://www.hillhouseinvestment.com/">高瓴<span>Hillhouse</span></a>
+<a target="_blank" rel="noopener noreferrer" href="https://www.5ycap.com/">五源资本<span>5Y Capital</span></a>
+</div></div>
+<div class="group">
+<h3 lang="zh">基模团队</h3><h3 lang="en">Foundation model teams</h3>
+<div class="cloud labs">
+<a target="_blank" rel="noopener noreferrer" href="https://qwen.ai/">Qwen</a>
+<a target="_blank" rel="noopener noreferrer" href="https://seed.bytedance.com/">Seed</a>
+<a target="_blank" rel="noopener noreferrer" href="https://www.kimi.com/">Kimi</a>
+<a target="_blank" rel="noopener noreferrer" href="https://www.zhipuai.cn/">Zhipu AI</a>
+</div></div></div>
+<p class="academia" lang="zh"><strong>高校与实验室</strong>　我也与清华大学、上海交通大学和北京大学的学者有过交流，关注实验室里的新方法如何在真实场景中得到验证。</p>
+<p class="academia" lang="en"><strong>Academia</strong>　I’ve also spoken with researchers at Tsinghua University, Shanghai Jiao Tong University and Peking University about testing new ideas outside the lab.</p>
+</div></section><section id="talk"><h2></h2><div class="grid"></div></section><section><h2 lang="zh">算力与数据合作</h2><h2 lang="en">Compute and data partnerships</h2><p lang="zh">我们为 AI 研究团队和创业公司提供模型训练与推理所需的算力。欢迎拥有高质量数据集的团队与我联系，探讨数据授权与应用。也期待与高校及科研机构的实验室合作，共建数据集、开展联合研究。</p><p lang="en">We provide compute for AI research teams and startups to train and run models. If your team has a high-quality dataset, I’d love to discuss licensing and potential uses. I also welcome collaborations with university and research labs to build datasets and pursue joint research.</p></section><section id="topics"><h2></h2><div id="rows"></div></section>
 <section id="message"><h2><span lang="zh">私密留言</span><span lang="en">Private note</span></h2>
 <form id="private-note" method="post" action="mailto:zhouxinyang0908@gmail.com" enctype="text/plain">
 <p id="privacy"><span lang="zh">留言不会公开。写好后，请在邮件应用中确认发送。</span><span lang="en">Your note stays off the site. Send it from your email app after reviewing the draft.</span></p>
@@ -31,11 +77,7 @@ let t=(a,b)=>en?b:a;document.documentElement.lang=t('zh-CN','en');$('.lang').tex
 $('h1').textContent=t('周歆洋','Xinyang Zhou');$('em').textContent=t('Xinyang Zhou','周歆洋');
 $('#intro').textContent=t('我在阿里云负责前沿 AI 业务拓展，为前沿研究团队及 AI 初创企业提供高性能算力、模型与数据服务，期待陪伴优秀的团队从早期探索走向规模化发展，与他们共同成长。此前任职于华为云，拥有数据科学与大数据技术专业背景。','I work in frontier AI business development at Alibaba Cloud, providing compute, model and data services to research teams and AI startups. I enjoy growing alongside teams from their first experiments through to scaling up. I previously worked at Huawei Cloud and studied Data Science and Big Data Technology.');
 $('#vc').textContent=t('家投资及财务顾问机构','Investment & advisory firms');$('#lab').textContent=t('个代表性基模团队','Foundation model teams');
-$('#network h2').textContent=t('日常交流圈','Who I connect with');
-$('#network .network').innerHTML=[
-[t('前沿投资','Investing'),t('我接触过红杉资本、高瓴资本、五源资本等 18 家投资及财务顾问机构，关注早期资金的流向和投资人的长期判断。','I’ve connected with 18 investment and advisory firms, including HongShan, Hillhouse and 5Y Capital. I follow early-stage funding and long-term investor perspectives.')],
-[t('基模研究','Research'),t('我与 Qwen、Seed、智谱、Kimi 等团队的研究员及技术负责人有过直接交流，关注他们对研究方向和个人发展的看法。','I’ve spoken with researchers and technical leads at Qwen, Seed, Zhipu and Kimi about research priorities and career paths.')],
-[t('高校与实验室','Academia'),t('我已与清华大学、上海交通大学和北京大学的学者建立联系，关注实验室里的新方法如何在真实场景中得到验证。','I’ve connected with researchers at Tsinghua University, Shanghai Jiao Tong University and Peking University. I follow how new methods are tested outside the lab.')]].map(([a,b])=>'<p><strong>'+a+'</strong>　'+b+'</p>').join('');
+
 $('.primary').textContent=t('发邮件聊聊 ↗','Get in touch ↗');$('#copy').textContent=t('复制邮箱','Copy email');$('#note').textContent=t('个人主页 · 仅代表个人观点','Personal views only');
 $('#talk h2').textContent=t('欢迎交流','Let’s connect');
 $('.grid').innerHTML='<div style="grid-column:1/-1"><p>'+t('我关注新团队如何从研究走向创业，也乐于分享一线 GPU 供需、训练成本和集群交付方面的观察。','I’m interested in how research teams get startups off the ground. I’m happy to share what I’m seeing firsthand in GPU supply and demand, training costs and cluster delivery.')+'</p><a style="color:var(--b)" href="mailto:'+mail+'?subject=Coffee%20in%20Beijing">'+t('随时约咖啡 ☕️','Let’s grab coffee ☕️')+'</a></div>';
