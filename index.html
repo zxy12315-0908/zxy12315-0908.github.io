@@ -4,6 +4,7 @@
 @media(max-width:730px){nav{height:65px}.links{gap:14px}.links a:first-child{display:none}.brand{font-size:14px;gap:6px}.logo{width:21px;height:21px}header,.grid,.row{display:block}header{padding:37px 0 26px}header p{font-size:16px;margin:17px 0 23px}em{font-size:29px}figure{width:min(90%,350px);margin:15px auto 0}article+article{margin-top:32px}article+article:before{display:none}.row p{margin-top:8px}section{padding:28px 0}footer{font-size:12px;gap:6px;flex-wrap:wrap}.actions{gap:18px}}
 
 header{padding:34px 0 42px}.stats{display:flex;gap:25px;margin:22px 0 28px}.stats div{font-size:14px;line-height:1.45;flex:1}.stats b{display:block;color:var(--b);font:normal 36px Georgia}.stats div+div{border-left:1px solid #d8dce4;padding-left:18px}.network{max-width:780px}.network p{margin:9px 0}.network strong{color:#171c26}@media(max-width:730px){.stats{gap:9px}.stats div{font-size:12px}.stats div+div{padding-left:9px}.stats b{font-size:30px}header{padding-bottom:18px}}
+#message h2{margin-bottom:4px}#message form{max-width:720px}#message p{font-size:14px;margin:0 0 18px}#message label{display:block;font-size:15px;margin:14px 0}#message textarea,#message input{display:block;width:100%;margin-top:5px;border:1px solid #c7cbd4;border-radius:6px;background:#fff;color:inherit;font:16px/1.6 Arial,"PingFang SC",sans-serif;padding:12px 14px}#message textarea{resize:vertical;min-height:120px}#message :focus-visible{outline:2px solid var(--b);outline-offset:2px}#message button{font-size:15px}#message button:hover{color:white}#message button:disabled{opacity:.65;cursor:wait}#message .feedback{margin:12px 0 0;overflow-wrap:anywhere}#message a{color:var(--b)}#message [hidden]{display:none}
 </style>
 <nav><a href="#" class="brand"><i class="logo"></i>鹿林 · Lu Lin</a><div class="links"><a href="#talk">交流</a><a href="#topics">关注方向</a><button class="lang">EN</button></div></nav>
 <header><div><small>BEIJING · ALIBABA CLOUD</small><h1>周歆洋</h1><em>Xinyang Zhou</em><div style="font:italic 21px/1.45 Georgia;color:#334563;margin-top:16px;max-width:455px">A long-term thought partner for frontier AI researchers and investors.</div><p id="intro"></p><div class="stats"><div><b>18</b><span id="vc">家投资及财务顾问机构</span></div><div><b>4</b><span id="lab">个代表性基模团队</span></div></div><div class="actions"><a class="primary" href="mailto:zhouxinyang0908@gmail.com"></a><button id="copy"></button></div></div><figure><canvas width="1200" height="1052" aria-label="Trefoil knot"></canvas><figcaption>FIG. 01　/　TREFOIL KNOT</figcaption></figure></header>
@@ -12,6 +13,15 @@ header{padding:34px 0 42px}.stats{display:flex;gap:25px;margin:22px 0 28px}.stat
 
 <p lang="en">At Alibaba Cloud, I’ve helped leading teams in recursive self-improvement (RSI) and embodied AI access compute for model training. I track GPU availability, rental rates and cluster lead times across China.</p>
 </div></section><section id="network"><h2></h2><div class="network"></div></section><section id="talk"><h2></h2><div class="grid"></div></section><section><h2 lang="zh">算力与数据合作</h2><h2 lang="en">Compute and data partnerships</h2><p lang="zh">我们为 AI 研究团队和创业公司提供模型训练与推理所需的算力。欢迎拥有高质量数据集的团队与我联系，探讨数据授权与应用。也期待与高校及科研机构的实验室合作，共建数据集、开展联合研究。</p><p lang="en">We provide compute for AI research teams and startups to train and run models. If your team has a high-quality dataset, I’d love to discuss licensing and potential uses. I also welcome collaborations with university and research labs to build datasets and pursue joint research.</p></section><section id="topics"><h2></h2><div id="rows"></div></section>
+<section id="message"><h2><span lang="zh">私密留言</span><span lang="en">Private note</span></h2>
+<form id="private-note" method="post" action="mailto:zhouxinyang0908@gmail.com" enctype="text/plain">
+<p id="privacy"><span lang="zh">留言不会公开。写好后，请在邮件应用中确认发送。</span><span lang="en">Your note stays off the site. Send it from your email app after reviewing the draft.</span></p>
+<label><span lang="zh">想聊些什么？</span><span lang="en">What’s on your mind?</span><textarea name="message" id="words" rows="4" maxlength="500" required aria-describedby="privacy"></textarea></label>
+<label><span lang="zh">微信或邮箱（选填）</span><span lang="en">WeChat or email (optional)</span><input type="text" id="contact" name="contact" maxlength="100"></label>
+
+<button class="primary" type="submit"><span lang="zh">打开邮件草稿 ↗</span><span lang="en">Open email draft ↗</span></button>
+<p role="status" class="feedback" id="feedback"></p>
+</form></section>
 <footer><a href="mailto:zhouxinyang0908@gmail.com">Email ↗</a><span id="note"></span></footer>
 <script>
 const $=q=>document.querySelector(q),mail='zhouxinyang0908@gmail.com';
@@ -39,4 +49,16 @@ const c=$('canvas').getContext('2d'),{sin,cos,PI}=Math;
 function point(t){return [sin(t)+2*sin(2*t),cos(t)-2*cos(2*t),-sin(3*t)]}
 let dots=[];for(let i=0;i<520;i++){let t=2*PI*i/520,[x,y,z]=point(t),[a,b,d]=point(t+.001).map((u,k)=>u-[x,y,z][k]),l=Math.hypot(a,b),m=Math.hypot(l,d);for(let j=0;j<55;j++){let u=j*2*PI/55+t*2,r=.68*cos(u),s=.68*sin(u),X=x-b*r/l-a*d*s/l/m,Y=y+a*r/l-b*d*s/l/m,Z=z+s*l/m;dots.push([600+140*(X*.94-Y*.34),525+140*(X*.34+Y*.94+.32),Z])}}
 for(let [x,y,z] of dots.sort((a,b)=>a[2]-b[2])){c.fillStyle='rgba(23,65,220,'+(.51+.21*z)+')';c.beginPath();c.arc(x,y,2.1+.46*z,0,7);c.fill()}
+const form=$('#private-note'), words=$('#words'), contact=$('#contact'), feedback=$('#feedback');
+words.oninput=()=>{words.setCustomValidity('');feedback.textContent=''};
+contact.oninput=()=>{feedback.textContent=''};
+form.onsubmit=e=>{
+ e.preventDefault();
+ const body=words.value.trim(),reply=contact.value.trim();
+ if(!body){words.setCustomValidity(en?'Write a note first.':'请先填写留言内容。');words.reportValidity();return}
+ const link='mailto:'+mail+'?subject='+encodeURIComponent('limbzxy.com · '+(en?'Private note':'私密留言'))+'&body='+encodeURIComponent(body+(reply?'\n\n'+(en?'Contact: ':'联系方式：')+reply:''));
+ feedback.textContent=en?'Send the draft in your email app. If it didn’t open, email me at ':'请在邮件应用中确认发送。若未打开，请直接发至 ';
+ const a=document.createElement('a');a.href='mailto:'+mail;a.textContent=mail;feedback.append(a);
+ window.location.href=link;
+};
 </script></html>
