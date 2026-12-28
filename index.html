@@ -29,14 +29,14 @@ header{padding:34px 0 42px}.network{max-width:780px}.network p{margin:9px 0}.net
 #network .group+.group{align-self:stretch;display:flex;flex-direction:column}
 #network .cloud.labs{width:100%;margin:auto;aspect-ratio:1.75;min-height:170px}
 #network .labs a:nth-child(5){left:50%;top:50%;font-size:7.8cqw;color:#1c4289}
-#network .cloud.funds{width:100%;max-width:675px;aspect-ratio:auto;margin:18px auto 0;display:flex;flex-direction:column;gap:3px}
+#network .cloud.funds{width:100%;max-width:675px;aspect-ratio:auto;margin:14px auto 0;display:flex;flex-direction:column;gap:1px}
 #network .fund-line{display:flex;align-items:center;justify-content:center;gap:0 6cqw;flex-wrap:wrap}
 #network .funds a{position:static;transform:none;line-height:1.4;min-height:42px;letter-spacing:-.025em}
 #network .funds a span{font:inherit}
 #network .funds a.s4{font-size:clamp(26px,7.3cqw,42px);color:#204be2;font-weight:750}
-#network .funds a.s3{font-size:clamp(22px,5.8cqw,33px);color:#193b96}
-#network .funds a.s2{font-size:clamp(16px,4.15cqw,24px)}
-#network .funds a.s1{font-size:clamp(14px,3.35cqw,19px);color:#4c6186}
+#network .funds a.s3{font-size:clamp(22px,5.8cqw,36px);color:#193b96}
+#network .funds a.s2{font-size:clamp(16px,4.25cqw,26px)}
+#network .funds a.s1{font-size:clamp(14px,3.55cqw,22px);color:#4c6186}
 #network .funds .fund-line:nth-child(even) .s2,#network .funds .fund-line:first-child a:last-child{color:#4265bf}
 @media(hover:hover){#network .cloud.funds a:hover{color:#002cc8;transform:scale(1.045)}}
 html[lang=en] #network .funds{flex-flow:row wrap;justify-content:center;gap:4px 20px}
@@ -46,7 +46,11 @@ html[lang=en] #network .fund-line{display:contents}
 @media(max-width:760px){#network .groups{grid-template-columns:1fr;gap:30px}#network .group{padding:0}#network .cloud.funds{flex-flow:row wrap;justify-content:center;gap:3px 15px}#network .fund-line{width:100%}#network .cloud.labs{margin-top:8px}}
 .actions{flex-wrap:wrap;row-gap:12px}.xiaohongshu{white-space:nowrap;color:var(--b)}.xiaohongshu:hover,.xiaohongshu:focus-visible{text-decoration:underline;text-underline-offset:4px}
 .footprints{display:inline-block;margin-top:20px;color:var(--b);font-size:15px}.footprints:hover,.footprints:focus-visible{text-decoration:underline;text-underline-offset:4px}#network h3 span{display:inline-block;font-size:14px;color:#526181;font-weight:400;letter-spacing:0}#network{scroll-margin-top:12px}
-@media(min-width:761px){#network .fund-line{justify-content:space-evenly;column-gap:1.5cqw}#network .fund-line:nth-child(2),#network .fund-line:nth-child(4){justify-content:space-between;padding-inline:3%}#network .cloud.labs{min-height:190px}}
+@media(min-width:761px){#network .fund-line{justify-content:space-evenly;column-gap:1.5cqw}#network .fund-line:nth-child(2),#network .fund-line:nth-child(4){justify-content:space-evenly;padding-inline:1%}#network .cloud.labs{min-height:190px}}
+#network .funds a.s2.accent{font-size:clamp(18px,5cqw,30px);font-weight:700}
+html[lang="zh-CN"] #network .fund-line:last-child{justify-content:center;column-gap:9cqw}
+@media(max-width:760px){#network .fund-line{column-gap:3cqw}#network .funds a{min-height:38px}}
+@container(max-width:345px){#network .fund-line{display:contents}}
 </style>
 <nav><a href="#" class="brand"><i class="logo"></i>鹿林 · Lu Lin</a><div class="links"><a href="#talk">交流</a><a href="#topics">关注方向</a><button class="lang">EN</button></div></nav>
 <header><div><small>BEIJING · ALIBABA CLOUD</small><h1>周歆洋</h1><em>Xinyang Zhou</em><div style="font:italic 21px/1.45 Georgia;color:#334563;margin-top:16px;max-width:455px">A long-term thought partner for frontier AI researchers and investors.</div><p id="intro"></p><div class="actions"><a class="primary" href="mailto:zhouxinyang0908@gmail.com"></a><button id="copy"></button><a class="xiaohongshu" target="_blank" rel="noopener noreferrer" href="https://xhslink.com/m/4clIVQMO2xD" title="鹿林 · 636866724"><span lang="zh">小红书 ↗</span><span lang="en">Xiaohongshu ↗</span></a></div><a class="footprints" href="#network"><span lang="zh">查看交流足迹 ↓</span><span lang="en">Explore conversations ↓</span></a></div><figure><canvas width="1200" height="1052" aria-label="Trefoil knot"></canvas><figcaption>FIG. 01　/　TREFOIL KNOT</figcaption></figure></header>
@@ -63,14 +67,14 @@ html[lang=en] #network .fund-line{display:contents}
 <div class="group">
 <h3 lang="zh">投资机构、战投与财务顾问 <span>（共 18 家，展示 14 家）</span></h3><h3 lang="en">Investors &amp; advisors <span>· 14 of 18 shown</span></h3>
 <div class="cloud funds"><div class="fund-line"><a class="s2" target="_blank" rel="noopener noreferrer" href="https://yunqi.vc/"><span lang="zh">云启资本</span><span lang="en">Yunqi Partners</span></a>
-<a class="s4" target="_blank" rel="noopener noreferrer" href="https://www.hillhouseinvestment.com/"><span lang="zh">高瓴</span><span lang="en">Hillhouse</span></a>
+<a class="s4" target="_blank" rel="noopener noreferrer" href="https://www.hillhouseinvestment.com/"><span lang="zh">高瓴资本</span><span lang="en">Hillhouse</span></a>
 <a class="s2" target="_blank" rel="noopener noreferrer" href="https://www.linear.vc/"><span lang="zh">线性资本</span><span lang="en">Linear Capital</span></a></div>
 <div class="fund-line"><a class="s2" target="_blank" rel="noopener noreferrer" href="https://www.catl.com/"><span lang="zh">宁德时代战投</span><span lang="en">CATL Strategic Investment</span></a>
-<a class="s3" target="_blank" rel="noopener noreferrer" href="https://www.5ycap.com/"><span lang="zh">五源</span><span lang="en">5Y Capital</span></a>
+<a class="s3" target="_blank" rel="noopener noreferrer" href="https://www.5ycap.com/"><span lang="zh">五源资本</span><span lang="en">5Y Capital</span></a>
 <a class="s2" target="_blank" rel="noopener noreferrer" href="https://www.tencent.com/zh-cn/"><span lang="zh">腾讯战投</span><span lang="en">Tencent Strategic Investment</span></a></div>
-<div class="fund-line"><a class="s2" target="_blank" rel="noopener noreferrer" href="https://www.gaorongvc.com/cn/"><span lang="zh">高榕</span><span lang="en">Gaorong Capital</span></a>
-<a class="s4" target="_blank" rel="noopener noreferrer" href="https://www.hongshan.com/"><span lang="zh">红杉</span><span lang="en">HongShan</span></a>
-<a class="s2" target="_blank" rel="noopener noreferrer" href="https://www.aliyun.com/"><span lang="zh">阿里云战投</span><span lang="en">Alibaba Cloud Strategic Investment</span></a></div>
+<div class="fund-line"><a class="s2 accent" target="_blank" rel="noopener noreferrer" href="https://www.gaorongvc.com/cn/"><span lang="zh">高榕资本</span><span lang="en">Gaorong Capital</span></a>
+<a class="s4" target="_blank" rel="noopener noreferrer" href="https://www.hongshan.com/"><span lang="zh">红杉资本</span><span lang="en">HongShan</span></a>
+<a class="s2 accent" target="_blank" rel="noopener noreferrer" href="https://www.aliyun.com/"><span lang="zh">阿里云战投</span><span lang="en">Alibaba Cloud Strategic Investment</span></a></div>
 <div class="fund-line"><a class="s2" target="_blank" rel="noopener noreferrer" href="https://www.freesvc.com/"><span lang="zh">峰瑞资本</span><span lang="en">FreesFund</span></a>
 <a class="s2" target="_blank" rel="noopener noreferrer" href="https://www.deepseek.com/"><span lang="zh">DeepSeek战投</span><span lang="en">DeepSeek Strategic Investment</span></a>
 <a class="s1" target="_blank" rel="noopener noreferrer" href="https://www.linkxcap.com/"><span lang="zh">星连资本</span><span lang="en">LinkX Capital</span></a></div>
